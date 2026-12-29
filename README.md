@@ -17,8 +17,9 @@ Desenvolvedora iniciante em transição de carreira. Estudante de Análise e Des
 - Ferramentas: Git, GitHub, Excel, Google Workspace, ClickUp
 - Inteligência artificial aplicada: automação de rotinas, organização e triagem de informações, sempre com revisão humana
 
-## Projeto
+## Projetos
 
+- PuppyNanny (https://puppynanny.com.br/) — plataforma digital de cuidados pet em desenvolvimento, criada e gerenciada por mim. Atuo na definição de funcionalidades, organização de demandas, testes, validação de entregas e evolução do produto, conectando necessidades de tutores e cuidadores a soluções digitais.
 - Sistema de Controle de Atendimentos (https://github.com/grazileite-dev/sistema-controle-atendimentos) — projeto integrador de ADS desenvolvido em Python, com cadastro, busca e atualização de atendimentos, fila FIFO com deque e persistência de dados em CSV.
 
 ## Contato
