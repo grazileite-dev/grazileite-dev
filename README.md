@@ -1,4 +1,4 @@
-# Olá, eu sou a Graziella Almeida Leite 👋
+# Olá, eu sou a Graziella Leite 👋
 
 Estudante de **Análise e Desenvolvimento de Sistemas (UNISA)**, em transição para a área de tecnologia, unindo experiência administrativa e executiva com programação, IA e automação de processos.
 
