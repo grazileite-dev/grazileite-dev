@@ -1,19 +1,20 @@
 # Olá, eu sou a Graziella Leite 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas (UNISA)**, em transição para a área de tecnologia, unindo experiência administrativa e executiva com programação, IA e automação de processos.
+**Desenvolvedora iniciante em transição de carreira** — estudante de Análise e Desenvolvimento de Sistemas (UNISA), construindo minha base em programação com projetos práticos e aplicando IA e automação à resolução de problemas reais.
 
 ## Sobre mim
-- 💼 Secretária Executiva e Assistente Virtual remota, com rotina de agenda, e-mails, follow-ups, pendências, documentos, planilhas e relatórios
-- 🤖 Uso prático de IA e ferramentas digitais para organizar informações, padronizar rotinas e automatizar tarefas repetitivas
-- 🐾 Criadora da [PuppyNanny](https://puppynanny.com.br/), plataforma digital de cuidados pet
-- 🎓 Estudando ADS na UNISA e em formação contínua em desenvolvimento de software
-- 🔎 Buscando estágio ou vaga iniciante em desenvolvimento, QA/testes, automação, dados ou suporte a sistemas — remoto ou noturno em Praia Grande/SP
+- 🎓 Estudante de **ADS na UNISA**, em formação contínua em desenvolvimento de software
+- 🐍 Programando em **Python**: lógica, funções, estruturas de dados e manipulação de arquivos
+- 🤖 Interesse em **IA aplicada e automação de processos** — uso ferramentas de IA no dia a dia, sempre com revisão humana
+- 🐾 Criadora da [PuppyNanny](https://puppynanny.com.br/), plataforma digital de cuidados pet, onde acompanho produto, demandas, testes e entregas
+- 💼 Venho da área administrativa/executiva, o que me deu visão de processos, organização, atenção a detalhe e comunicação — hoje aplico isso ao desenvolvimento
+- 🔎 Buscando **estágio ou vaga iniciante** em desenvolvimento, QA/testes, automação, dados ou suporte a sistemas — remoto ou noturno em Praia Grande/SP
 
-## Tecnologias e ferramentas
-- **Programação:** Python (projetos acadêmicos, estruturas de dados, manipulação de arquivos CSV)
-- **Dados e planilhas:** Excel, Google Planilhas, CSV
-- **Ferramentas:** Git/GitHub, Microsoft Office, Outlook, Gmail, Google Workspace, ClickUp, sistemas de gestão
-- **IA aplicada:** triagem e resumo de documentos/e-mails, organização de informações e automação de rotinas, sempre com revisão humana
+## Tecnologias
+- **Linguagens:** Python
+- **Conceitos:** lógica de programação, estruturas de dados (fila FIFO), manipulação de arquivos CSV
+- **Ferramentas:** Git/GitHub, Excel, Google Workspace, ClickUp
+- **IA aplicada:** automação de rotinas, organização e triagem de informações
 
 ## Projeto em destaque
 - [Sistema de Controle de Atendimentos](https://github.com/grazileite-dev/sistema-controle-atendimentos) — projeto integrador de ADS em Python: cadastro, busca e atualização de atendimentos, fila FIFO com `deque` e persistência em CSV.
